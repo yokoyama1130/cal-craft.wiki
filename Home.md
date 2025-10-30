@@ -16,6 +16,5 @@ DM機能<br>
 使用技術：cakephp、JavaScript、docker、mysql、flutter(別ファイル)<br>
 
 web版はMVCモデルを採用、モバイル版ではAPIを使用（web用とAPI用のコントローラーがある）<br>
-モバイルのフロントファイル：[(https://github.com/yokoyama1130/OrcaFolio)]<br>
-[text](https://github.com/yokoyama1130/OrcaFolio)
+[モバイルのフロントエンドファイル](https://github.com/yokoyama1130/OrcaFolio)
 
